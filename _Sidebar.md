@@ -4,5 +4,5 @@
 [How-To Guide](https://github.com/csgoh/processpiper/wiki/How-To)<br>
 [Gallery](https://github.com/csgoh/processpiper/wiki/Gallery)<br>
 [Change Logs](https://github.com/csgoh/processpiper/wiki/Change-Logs)<br>
-[Author](https://github.com/csgoh/processpiper/wiki/Author)<br>
+[Author](https://github.com/csgoh/roadmap-generator/wiki/Author)<br>
 [Licence](https://github.com/csgoh/processpiper/wiki/Licence)<br>
