@@ -140,6 +140,11 @@ with my_process_map.add_lane("Application User") as lane1:
     end = lane1.add_element("End", EventType.END)
 ```
 
+* There are several types of elements that you can add to the diagram. You can use the `EventType`, `ActivityType`, and `GatewayType` classes to specify the type of the element.
+  * Event types: `EventType.START`, `EventType.END`, `EventType.INTERMEDIATE`, `EventType.TIMER`
+  * Activity types: `ActivityType.TASK`, `ActivityType.SUBPROCESS`
+  * Gateway types: `GatewayType.EXCLUSIVE`, `GatewayType.INCLUSIVE`, `GatewayType.PARALLEL`
+
 ### Connecting Elements
 
 To connect elements, you can use the `connect` method:
