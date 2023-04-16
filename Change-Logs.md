@@ -1,6 +1,8 @@
 If you have great ideas on how to improve ProcessPiper, please send me your ideas via [GitHub Discussions](https://github.com/csgoh/processpiper/discussions). Thanks!
 
 <br/>
+## 0.2.0 : Coming Soon!
+* Able to add connection label when rendering diagram with text2diagram library
 
 
 ## 0.1.0 : 2023 April 16
