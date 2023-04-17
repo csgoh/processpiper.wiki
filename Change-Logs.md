@@ -2,8 +2,8 @@ If you have great ideas on how to improve ProcessPiper, please send me your idea
 
 <br/>
 
-## 0.2.0 : Coming Soon!
-* Able to add connection label when rendering diagram with text2diagram library
+## 0.2.0 : 2023 April 17
+* Able to add connection label when rendering diagram with text2diagram library. Eg: login-"credentials"->display_dashboard
 
 
 ## 0.1.0 : 2023 April 16
