@@ -1,5 +1,35 @@
 If you have great ideas on how to improve ProcessPiper, please send me your ideas via [GitHub Discussions](https://github.com/csgoh/processpiper/discussions). Thanks!
 
+## Future Implementations:
+* Group artefact
+* Text annoation
+* Events
+  * Message event
+  * Terminate end event
+* Activities
+  * User task
+  * Script task
+  * Manual task
+  * Business rule task
+  * Service Task
+  * Send Task
+  * Receive Task
+* Gateways
+  * Complex gateway
+  * Event-based gateway
+  * Event-based gateway to start a process
+  * Parallel event-based gateway to start a process
+* Data
+  * Data object
+  * Data Store
+* Flow
+  * Association
+  * Data association
+* BPMN validation rules
+  * Always use Start and End events
+  * Use gateways to depict split or merge of flows
+  * Alway place an Activity that will determine the diverging conditions(s) just before a diverging Gatway of type Exclusive, Inclusive and Complex
+
 <br/>
 
 ## 0.3.0 : 2023 Appil 21
