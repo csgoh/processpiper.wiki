@@ -2,7 +2,7 @@ If you have great ideas on how to improve ProcessPiper, please send me your idea
 
 ## Future Implementations:
 * Group artefact
-* Text annoation
+* Text annotation
 * Events
   * Message event
   * Terminate end event
