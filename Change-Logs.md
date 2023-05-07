@@ -32,6 +32,10 @@ If you have great ideas on how to improve ProcessPiper, please send me your idea
 
 <br/>
 
+## 0.3.2 : Coming Soon! 🚀 
+* Set font for the entire diagram
+* Data elements
+
 ## 0.3.1 : 2023 April 28
 * Added '#' comment line to text2diagram method
 * Calling render() method without providing output file name will not result in random png file generated
