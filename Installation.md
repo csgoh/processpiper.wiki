@@ -15,7 +15,7 @@ To verify that the installation works run the following Python code:
 from processpiper import version
 
 version.__version__
-'v0.3.0'
+'v0.3.1'
 ```
 ### 
 Processpiper has been tested on the following OSes:
