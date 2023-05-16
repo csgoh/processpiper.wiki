@@ -31,7 +31,9 @@ If you have great ideas on how to improve ProcessPiper, please send me your idea
 <br/>
 
 ## 0.4.0 : 2023 May 16 :fire:
-* Removed the dependency of Arial font on Linux system
+* Removed the dependency of Arial font on Linux system. i.e. The following commands to install MSCoreFonts is no longer required.
+    * sudo apt install ttf-mscorefonts-installer
+    * sudo fc-cache -f
 * Added Message, Signal, Conditional and Link event types
 * Added Event gateway type
 * Code clean up
