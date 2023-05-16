@@ -24,7 +24,7 @@ Processpiper has been tested on the following OSes:
 * MacOS 
 
 Note: 
-* For Ubuntu, run the following commands to install arial font
+* For Ubuntu, if you wish to use Arial font, run the following commands. However, this is optional. The package will use DejaVuSans font if Arial font has not been installed.
   * sudo apt install ttf-mscorefonts-installer
   * sudo fc-cache -f
 
