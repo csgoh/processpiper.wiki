@@ -4,7 +4,6 @@ If you have great ideas on how to improve ProcessPiper, please send me your idea
 * Group artefact
 * Text annotation
 * Events
-  * Message event
   * Terminate end event
 * Activities
   * User task
@@ -16,7 +15,6 @@ If you have great ideas on how to improve ProcessPiper, please send me your idea
   * Receive Task
 * Gateways
   * Complex gateway
-  * Event-based gateway
   * Event-based gateway to start a process
   * Parallel event-based gateway to start a process
 * Data
@@ -32,7 +30,12 @@ If you have great ideas on how to improve ProcessPiper, please send me your idea
 
 <br/>
 
-## 0.3.2 : Coming Soon! 🚀 
+## 0.4.0 : 2023 May 16 :fire:
+* Removed the dependency of Arial font on Linux system
+* Added Message, Signal, Conditional and Link event types
+* Added Event gateway type
+* Code clean up
+
 * Set font for the entire diagram
 * Data elements
 
