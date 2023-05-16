@@ -54,11 +54,16 @@ The syntax for defining a process map is as follows:
     - use `(end)` to create an end event
     - use `(@timer` and `)` to create a timer event. Example `(@timer Trigger every 1 hour) as timer_event`
     - use `(@intermediate` and `)` to create an intermediate event. Example `(@intermediate Message Received) as intermediate_event`
+    - use `(@message` and `)` to create a message event
+    - use `(@signal` and `)` to create a signal event
+    - use `(@conditional` and `)` to create a conditional event
+    - use `(@link` and `)` to create a link event
   - Use `[` and `]` to create an activity. By default, the activity type is `TASK`. Example `[Place Order] as place_order`
     - use `[@subprocess]` to create a subprocess. Example `[@subprocess Get Approval] as get_approval`` 
   - Use `<` and `>` to create a gateway. By default, the gateway type is `EXCLUSIVE`. Example `<Result Found?> as result_found`
     - Use `<@parallel` and `>` to create a parallel gateway. Example `<@parallel Span Out> as span_out`
     - Use `<@inclusive` and `>` to create an inclusive gateway. Example `<@inclusive Condition Met?> as condition_met`
+    - Use `<@event` and `>` to create an event gateway
 - To connect two elements, use `->`. You can chain multiple connections using `->`:
   - Example: 
     - login->enter_keyword
@@ -146,9 +151,9 @@ with my_process_map.add_lane("Application User") as lane1:
 ```
 
 * There are several types of elements that you can add to the diagram. You can use the `EventType`, `ActivityType`, and `GatewayType` classes to specify the type of the element.
-  * Event types: `EventType.START`, `EventType.END`, `EventType.INTERMEDIATE`, `EventType.TIMER`
+  * Event types: `EventType.START`, `EventType.END`, `EventType.INTERMEDIATE`, `EventType.TIMER`, `EventType.MESSAGE`, `EventType.SIGNAL`, `EventType.CONDITIONAL`, `EventType.LINK`
   * Activity types: `ActivityType.TASK`, `ActivityType.SUBPROCESS`
-  * Gateway types: `GatewayType.EXCLUSIVE`, `GatewayType.INCLUSIVE`, `GatewayType.PARALLEL`
+  * Gateway types: `GatewayType.EXCLUSIVE`, `GatewayType.INCLUSIVE`, `GatewayType.PARALLEL`, `GatewayType.EVENT`
 
 ### Connecting Elements
 
