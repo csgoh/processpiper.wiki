@@ -45,6 +45,7 @@ render(input_syntax, "my_diagram.png")
 The syntax for defining a process map is as follows:
 
 - `title`: The title of the diagram.
+- `width` : (Optional) Specify the width of the diagram.
 - `colourtheme`: The colour theme to use
 - `lane`: The name of the lane.
 - `pool`: The name of the pool.
