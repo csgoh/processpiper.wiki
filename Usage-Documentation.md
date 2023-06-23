@@ -3,7 +3,7 @@
 
 ## Usage
 There are two methods to generate BPMN diagrams:
-1. Use plain text: This allows you to generate BPMN diagrams using plain text. This is useful if you want to generate BPMN diagrams from a text file or a database. The aim is to make it easier for non-technical users to generate BPMN diagrams. 
+1. Use PiperFlow: This allows you to generate BPMN diagrams using English like syntax. This is useful if you want to generate BPMN diagrams from a text file or a database. The aim is to make it easier for non-technical users to generate BPMN diagrams. 
 2. Use python code: You generate BPMN diagrams by leveraging Processpiper library. 
 
 ### Method 1: Generate BPMN diagram using English like `PiperFlow` syntax
