@@ -6,8 +6,8 @@ There are two methods to generate BPMN diagrams:
 1. Use plain text: This allows you to generate BPMN diagrams using plain text. This is useful if you want to generate BPMN diagrams from a text file or a database. The aim is to make it easier for non-technical users to generate BPMN diagrams. 
 2. Use python code: You generate BPMN diagrams by leveraging Processpiper library. 
 
-### Method 1: Generate BPMN diagram using plain text
-To create a process map using text, you need to define the diagram using a specific syntax. Here is an example:
+### Method 1: Generate BPMN diagram using English like `PiperFlow` syntax
+To create a process map using PirperFlow, you need to define the diagram using a specific syntax. Here is an example:
 
 ```python
 from processpiper.text2diagram import render
@@ -42,7 +42,7 @@ render(input_syntax, "my_diagram.png")
 
 ### Syntax
 
-The syntax for defining a process map is as follows:
+The PiperFlow syntax for defining a process map is as follows:
 
 - `title`: The title of the diagram.
 - `width` : (Optional) Specify the width of the diagram.
