@@ -30,7 +30,13 @@ If you have great ideas on how to improve ProcessPiper, please send me your idea
 
 <br/>
 
-## 0.4.0 : 2023 May 16 :fire:
+## 0.4.1 : 2023 June 23 :fire:
+* Revamped elements placement logic. The code is much easier to maintain and the display layout is more compact.
+* Added collision detection logic. The connect lines would now avoid overlapping with element shape. It is not perfect, but hopefully it is a step in the right direction.
+* Enhanced English like `PiperFlow` syntax. You can now specify `width` in the syntax.
+* Cleaned up code further.
+
+## 0.4.0 : 2023 May 16
 * Removed the dependency of Arial font on Linux system. i.e. The following commands to install MSCoreFonts is no longer required.
     * sudo apt install ttf-mscorefonts-installer
     * sudo fc-cache -f
