@@ -1,36 +1,13 @@
 If you have great ideas on how to improve ProcessPiper, please send me your ideas via [GitHub Discussions](https://github.com/csgoh/processpiper/discussions). Thanks!
 
-## Future Implementations:
-* Group artefact
-* Text annotation
-* Events
-  * Terminate end event
-* Activities
-  * User task
-  * Script task
-  * Manual task
-  * Business rule task
-  * Service Task
-  * Send Task
-  * Receive Task
-* Gateways
-  * Complex gateway
-  * Event-based gateway to start a process
-  * Parallel event-based gateway to start a process
-* Data
-  * Data object
-  * Data Store
-* Flow
-  * Association
-  * Data association
-* BPMN validation rules
-  * Always use Start and End events
-  * Use gateways to depict split or merge of flows
-  * Alway place an Activity that will determine the diverging conditions(s) just before a diverging Gatway of type Exclusive, Inclusive and Complex
 
 <br/>
 
-## 0.4.1 : 2023 June 23 :fire:
+## 0.4.2 : 2023 July 23 :fire:
+* Fixed [#17](https://github.com/csgoh/processpiper/issues/17) : Connections appear to be going at the wrong direction.
+* Used `rich` package to improve debug message readability.
+
+## 0.4.1 : 2023 June 23
 * Revamped elements placement logic. The code is much easier to maintain and the display layout is more compact.
 * Added collision detection logic. The connect lines would now avoid overlapping with element shape. It is not perfect, but hopefully it is a step in the right direction.
 * Enhanced English like `PiperFlow` syntax. You can now specify `width` in the syntax.
