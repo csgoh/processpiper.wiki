@@ -18,10 +18,7 @@ version.__version__
 'v0.4.0'
 ```
 ### 
-Processpiper has been tested on the following OSes:
-* Windows 
-* Ubuntu 
-* MacOS 
+
 
 Note: 
 * For Ubuntu, if you wish to use Arial font, run the following commands. However, this is optional. The package will use DejaVuSans font if Arial font has not been installed.
@@ -29,5 +26,15 @@ Note:
   * sudo fc-cache -f
 
 
+### Python version requirements:
+* Python 3.10, 3.11
+  
+### Library Dependencies
+* Pillow 9.5.0
+* Rich 13.4.2
 
+### Supported Platforms
+* Windows
+* Ubuntu
+* MacOS
 
