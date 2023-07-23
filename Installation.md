@@ -15,7 +15,7 @@ To verify that the installation works run the following Python code:
 from processpiper import version
 
 version.__version__
-'v0.4.0'
+
 ```
 ### 
 
