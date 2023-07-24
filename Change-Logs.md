@@ -3,7 +3,11 @@ If you have great ideas on how to improve ProcessPiper, please send me your idea
 
 <br/>
 
-## 0.4.2 : 2023 July 23 :fire:
+## 0.4.3 : 2023 July 24 :fire:
+* Fixed layout and connections issue
+![image](https://github.com/csgoh/processpiper/assets/20867152/72ec08a8-e560-4aea-9c60-045f1760113c)
+
+## 0.4.2 : 2023 July 23 
 * Fixed [#17](https://github.com/csgoh/processpiper/issues/17) : Connections appear to be going at the wrong direction.
 * Used `rich` package to improve debug message readability.
 
