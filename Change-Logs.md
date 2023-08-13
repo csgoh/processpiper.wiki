@@ -3,7 +3,11 @@ If you have great ideas on how to improve ProcessPiper, please send me your idea
 
 <br/>
 
-## 0.4.3 : 2023 July 24 :fire:
+## 0.5.0 : 2023 August 13 :fire:
+* Implemented SVG painter [#14](https://github.com/csgoh/processpiper/discussions/14). You can now save your diagram in SVG file format. See [Wiki](https://github.com/csgoh/processpiper/wiki/Usage-Documentation) for more details.
+* Implemented maximum connections validation [#31](https://github.com/csgoh/processpiper/discussions/31). i.e. An element can have up to a maximum of 4 connections (incoming and outgoing connection combined).
+
+## 0.4.3 : 2023 July 24 
 * Fixed layout and connections issue
 ![image](https://github.com/csgoh/processpiper/assets/20867152/72ec08a8-e560-4aea-9c60-045f1760113c)
 
