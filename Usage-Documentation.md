@@ -128,6 +128,11 @@ To create a process map, you need to create a `ProcessMap` object and specify th
 ```python
 with ProcessMap("Sample Process Map") as my_process_map:
 ```
+Note:
+* By default, ProcessPiper saves diagram in PNG format. You can change it to SVG format, by specifying painter type when creating ProcessMap:
+```python
+with ProcessMap("Sample Process Map", painter_type = "SVG") as my_process_map:
+```
 
 ### Adding Pool
 To add a pool to the process map, you can use the `add_pool` method. You can also use the `with` statement to add a pool:
