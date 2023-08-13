@@ -1,9 +1,10 @@
-**Table of contents:**
+## Table of contents:
 - [HOW-TO Save Diagram in SVG](#how-to-save-diagram-in-svg)
+- [HOW-TO Display code with line numbers](#how-to-display-code)
 
 <br/>
 
-<a id="how-to-use-context-manager-syntax"></a>
+<a id="#how-to-save-diagram-in-svg"></a>
 ## HOW TO: Save Diagram in Scalable Vector Graphics (SVG) format
 To save diagram in SVG instead of the default PNG format, specify `painter_type` when creating ProcessMap. 
 
@@ -13,4 +14,47 @@ with ProcessMap(
     ) as my_process_map:
    ...
    my_process_map.save("my_process.svg")
+```
+
+<a id="#how-to-display-code"></a>
+## HOW TO: Display generated code with line numbers
+To display generated code, print the return code using text2diagram.show_code_with_line_number() function.
+
+```python
+input_syntax = """<your piperflow text>"""
+
+gen_code, img = text2diagram.render(input_syntax)
+text2diagram.show_code_with_line_number(gen_code)
+```
+
+```text
+  1 from processpiper import ProcessMap, EventType, ActivityType, GatewayType
+  2 with ProcessMap("debug", colour_theme="BLUEMOUNTAIN", width=10000) as my_process_map:
+  3     with my_process_map.add_pool("Pool") as pool1:
+  4         with pool1.add_lane("") as lane1:
+  5             start = lane1.add_element("start", EventType.START)
+  6             activity_14 = lane1.add_element("the customer receives feedback from the assessor or approver", ActivityType.TASK)
+  7             end = lane1.add_element("end", EventType.END)
+  8             activity_13 = lane1.add_element("assess the request", ActivityType.TASK)
+  9             gateway_1 = lane1.add_element("", GatewayType.EXCLUSIVE)
+ 10             gateway_2 = lane1.add_element("", GatewayType.EXCLUSIVE)
+ 11             deny_the_loan = lane1.add_element("deny the loan", ActivityType.TASK)
+ 12             approve_the_loan = lane1.add_element("approve the loan", ActivityType.TASK)
+ 13             send_the_request = lane1.add_element("send the request", ActivityType.TASK)
+ 14             gateway_2_end = lane1.add_element("", GatewayType.EXCLUSIVE)
+ 15             gateway_1_end = lane1.add_element("", GatewayType.EXCLUSIVE)
+ 16         start.connect(activity_13)
+ 17         activity_13.connect(gateway_1)
+ 18         gateway_1.connect(gateway_2)
+ 19         gateway_1.connect(approve_the_loan, "the loan is \nsmall, the \ncustomer is")
+ 20         approve_the_loan.connect(gateway_1_end)
+ 21         gateway_2.connect(deny_the_loan)
+ 22         gateway_2.connect(send_the_request, "the customer is")
+ 23         send_the_request.connect(gateway_2_end)
+ 24         deny_the_loan.connect(gateway_2_end)
+ 25         gateway_2_end.connect(gateway_1_end)
+ 26         gateway_1_end.connect(activity_14)
+ 27         activity_14.connect(end)
+ 28     my_process_map.draw()
+ 29     my_process_map.save("piper_20230813_144818.png")
 ```
