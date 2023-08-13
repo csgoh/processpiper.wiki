@@ -32,6 +32,7 @@ Note:
 ### Library Dependencies
 * Pillow 9.5.0
 * Rich 13.4.2
+* drawsvg 2.2.0
 
 ### Supported Platforms
 * Windows
