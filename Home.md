@@ -21,12 +21,17 @@ There are several reasons why you might want to use ProcessPiper:
     * Event: Start, End, Timer, Intermediate, Message, Signal, Conditional and Link
     * Activity: Task, Subprocess
     * Gateway: Inclusive, Exclusive, Parallel, Event
-* Support for different colour themes
+* Support 10 different colour themes
   * Default
   * GREYWOOF
   * BLUEMOUNTAIN
   * ORANGEPEEL
   * GREENTURTLE
-* Save diagram as PNG file
+  * SUNFLOWER (available in v0.5.1)
+  * PURPLERAIN (available in v0.5.1)
+  * RUBYRED (available in v0.5.1)
+  * TEALWATERS (available in v0.5.1)
+  * SEAFOAMS (available in v0.5.1)
+* Save diagram as PNG or SVG file
 
 With ProcessPiper, you can easily generate professional business process diagrams with Python code. Try it out today and see how it can improve your workflow!
