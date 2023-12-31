@@ -1,6 +1,7 @@
 ## Table of contents:
 - [HOW-TO Save Diagram in SVG](#how-to-save-diagram-in-svg)
 - [HOW-TO Display code with line numbers](#how-to-display-code)
+- [HOW-TO Manually select connection sides for elements](#how-to-select_sides)
 
 <br/>
 
@@ -27,7 +28,7 @@ gen_code, img = text2diagram.render(input_syntax)
 text2diagram.show_code_with_line_number(gen_code)
 ```
 
-```text
+```python
   1 from processpiper import ProcessMap, EventType, ActivityType, GatewayType
   2 with ProcessMap("debug", colour_theme="BLUEMOUNTAIN", width=10000) as my_process_map:
   3     with my_process_map.add_pool("Pool") as pool1:
@@ -58,3 +59,33 @@ text2diagram.show_code_with_line_number(gen_code)
  28     my_process_map.draw()
  29     my_process_map.save("piper_20230813_144818.png")
 ```
+
+<a id="#how-to-select_sides"></a>
+## HOW TO: Manually select connection sides for elements
+An element has four connection points. Namely: Top, Bottom, Left and Right.
+
+<img width="433" alt="four-sides" src="https://github.com/csgoh/processpiper/assets/20867152/9c984f72-15c2-417d-a2d1-b8cc60452e41">
+
+Processpiper library connects these shapes automatically according to their connection points' distance. If the output is not how you like it, you can manually specify the connection side. Here is how:
+
+Example 1: Connect from Side.Bottom to Side.Left
+
+<img width="635" alt="example1" src="https://github.com/csgoh/processpiper/assets/20867152/ee27d3c2-b997-4f0b-80e3-345a699c24ad">
+
+To draw a connection from source element's bottom point to target element's left point as shown above, specify the `source_connection_side` and `target_connection_side` when calling `connect()` method.
+
+```python
+source_element.connect(target_element, source_connection_point=Side.BOTTOM, source_connection_point=Side.LEFT)
+```
+
+Example 2: Connect from Side.RIGHT to Side.RIGHT
+
+<img width="660" alt="example2" src="https://github.com/csgoh/processpiper/assets/20867152/f5a78fd2-a741-4b1c-974a-3b61e0019459">
+
+To draw a connection from source element's right point to target element's right point as shown above, specify the `source_connection_side` and `target_connection_side` when calling `connect()` method.
+
+```python
+source_element.connect(target_element, source_connection_point=Side.RIGHT, source_connection_point=Side.RIGHT)
+```
+Note:
+* If you only specify either of the sides (`source_connection_side` or `target_connection_side`), processpiper library will automatically determine the nearest point for the corresponding element.
