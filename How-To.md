@@ -72,7 +72,7 @@ An element has four connection points. Namely: Top, Bottom, Left and Right.
 
 Processpiper library connects these shapes automatically according to their connection points' distance. If the output is not how you like it, you can manually specify the connection side. Here is how:
 
-Example 1: Connect from Side.Bottom to Side.Left
+### Example 1: Connect from Side.Bottom to Side.Left
 
 <img width="635" alt="example1" src="https://github.com/csgoh/processpiper/assets/20867152/ee27d3c2-b997-4f0b-80e3-345a699c24ad">
 
@@ -82,7 +82,7 @@ To draw a connection from source element's bottom point to target element's left
 source_element.connect(target_element, source_connection_point=Side.BOTTOM, source_connection_point=Side.LEFT)
 ```
 
-Example 2: Connect from Side.RIGHT to Side.RIGHT
+### Example 2: Connect from Side.RIGHT to Side.RIGHT
 
 <img width="660" alt="example2" src="https://github.com/csgoh/processpiper/assets/20867152/f5a78fd2-a741-4b1c-974a-3b61e0019459">
 
