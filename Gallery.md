@@ -1,5 +1,5 @@
-Example with DEFAULT colour theme
-![Sample 1](https://github.com/csgoh/processpiper/blob/main/images/test/test_auto_case1.png)
+DEFAULT colour theme
+![test_case10-DEFAULT](https://github.com/csgoh/processpiper/assets/20867152/8e0e085d-432f-4eef-9e97-d9e33e745e38)
 
 BLUEMOUNTAIN colour theme
 ![Sample 2BLUEMOUNTAIN colour theme](https://github.com/csgoh/processpiper/blob/main/images/test/test_case10-BLUEMOUNTAIN.png)
