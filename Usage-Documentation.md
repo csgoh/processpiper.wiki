@@ -221,11 +221,11 @@ Ten colour themes are available:
 * `BlUEMOUNTAIN`
 * `GREYWOOF`
 * `ORANGEPEEL`
-* `SUNFLOWER` (available in v0.5.1)
-* `PURPLERAIN` (available in v0.5.1)
-* `RUBYRED` (available in v0.5.1)
-* `TEALWATERS` (available in v0.5.1)
-* `SEAFOAMS` (available in v0.5.1)
+* `SUNFLOWER` (available in v0.6)
+* `PURPLERAIN` (available in v0.6)
+* `RUBYRED` (available in v0.6)
+* `TEALWATERS` (available in v0.6)
+* `SEAFOAMS` (available in v0.6)
 
 See [Gallery](https://github.com/csgoh/processpiper/wiki/Gallery) for all the colour themes.
 
