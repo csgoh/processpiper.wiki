@@ -42,13 +42,20 @@ render(input_syntax, "my_diagram.png")
 
 ### Syntax
 
+#### Diagram Configurations
 The PiperFlow syntax for defining a process map is as follows:
 
 - `title`: The title of the diagram.
+- `footer`: The footer text to display on the diagram.
 - `width` : (Optional) Specify the width of the diagram.
 - `colourtheme`: The colour theme to use
+
+
+#### Lane & Pool Configurations
 - `lane`: The name of the lane.
 - `pool`: The name of the pool.
+
+#### Element/Shape Configurations
 - To add elements to the lane, use one of the following tags. You place your element description within the tag:
   - Use `(` and `)` to create event element
     - use `(start)` to create a start event
@@ -65,11 +72,21 @@ The PiperFlow syntax for defining a process map is as follows:
     - Use `<@parallel` and `>` to create a parallel gateway. Example `<@parallel Span Out> as span_out`
     - Use `<@inclusive` and `>` to create an inclusive gateway. Example `<@inclusive Condition Met?> as condition_met`
     - Use `<@event` and `>` to create an event gateway
+
+#### Connection Configurations
 - To connect two elements, use `->`. You can chain multiple connections using `->`:
   - Example: 
     - login->enter_keyword
     - start->login->enter_keyword->search_records->result_found->display_result->logout->end
-- `footer`: The footer text to display on the diagram.
+- To add label to the connection, add ":" when connecting elements. 
+**NOTE: This is a breaking change.**. Versions prior to 0.6 use `start-"Enter Credentials->login` syntax.
+  - Example:
+    - `start->login: Enter credentials`
+- To specify the connection point manually, add connection side. See [How to select sides](https://github.com/csgoh/processpiper/wiki/How-To#how-to-select_sides) for more information.
+  - Example:
+    - `start-(bottom, top)->login`
+    - `start-(bottom, top)->login: Enter credentials`
+
 
 Indentation is not required. However, it is recommended to use indentation to make the diagram easier to read.
 
