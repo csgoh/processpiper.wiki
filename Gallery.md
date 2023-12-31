@@ -1,4 +1,4 @@
-Example
+Example with DEFAULT colour theme
 ![Sample 1](https://github.com/csgoh/processpiper/blob/main/images/test/test_auto_case1.png)
 
 BLUEMOUNTAIN colour theme
