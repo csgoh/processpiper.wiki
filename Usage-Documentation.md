@@ -79,7 +79,7 @@ The PiperFlow syntax for defining a process map is as follows:
     - login->enter_keyword
     - start->login->enter_keyword->search_records->result_found->display_result->logout->end
 - To add label to the connection, add ":" when connecting elements. 
-**NOTE: This is a breaking change.**. Versions prior to 0.6 use `start-"Enter Credentials->login` syntax.
+**NOTE: This is a breaking change in v0.6.** Versions prior to 0.6 use `start-"Enter Credentials->login` syntax.
   - Example:
     - `start->login: Enter credentials`
 - To specify the connection point manually, add connection side. See [How to select sides](https://github.com/csgoh/processpiper/wiki/How-To#how-to-select_sides) for more information.
@@ -187,6 +187,17 @@ start.connect(login).connect(search_records).connect(result_found)
 result_found.connect(display_result).connect(logout).connect(end)
 result_found.connect(search_records)
 ```
+
+### Adding label
+To add a label to the connection, add your label as the second parameter to the `connect` method:
+
+```python
+start.connect(login, "Enter Credentials")
+```
+
+### Specifying connection sides
+See [How to select connection sides](https://github.com/csgoh/processpiper/wiki/How-To#how-to-select_sides) for more information.
+
 
 ### Drawing and Saving the Diagram
 To draw the diagram on the screen, you can use the `draw` method. To save the diagram as a PNG file, you can use the `save` method:
