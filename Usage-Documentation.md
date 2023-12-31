@@ -227,7 +227,7 @@ Ten colour themes are available:
 * `TEALWATERS` (available in v0.5.1)
 * `SEAFOAMS` (available in v0.5.1)
 
-
+See [Gallery](https://github.com/csgoh/processpiper/wiki/Gallery) for all the colour themes.
 
 ### Examples
 
