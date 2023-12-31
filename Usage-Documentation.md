@@ -188,13 +188,16 @@ ProcessPiper comes with several colour themes that you can use to change the app
 with ProcessMap("Sample Process Map", colour_theme="GREENTURTLE") as my_process_map:
 ```
 
-Four colour themes are available:
+Ten colour themes are available:
 * `GREENTURTLE`
 * `BlUEMOUNTAIN`
 * `GREYWOOF`
 * `ORANGEPEEL`
-
-
+* `SUNFLOWER` (available in v0.5.1)
+* `PURPLERAIN` (available in v0.5.1)
+* `RUBYRED` (available in v0.5.1)
+* `TEALWATERS` (available in v0.5.1)
+* `SEAFOAMS` (available in v0.5.1)
 
 
 
