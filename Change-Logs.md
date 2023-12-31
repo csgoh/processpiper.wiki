@@ -5,7 +5,7 @@ If you have great ideas on how to improve ProcessPiper, please send me your idea
 
 ## 0.6.0 : Releasing soon!
 * Simplified connection implementation and fixed issues where some diagrams cannot be rendered.
-* Added the ability to configure connection direction
+* Added the ability to configure connection direction manually.
 * Added new validation. All shapes (except start/end events) require an incoming connection.
 * There is a breaking change made to processpiper.text2diagram package. See this [page]() for further information.
 
