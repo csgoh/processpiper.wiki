@@ -3,8 +3,9 @@
 - [HOW-TO Display code with line numbers](#how-to-display-code)
 - [HOW-TO Manually select connection sides for elements](#how-to-select_sides)
 
-<br/>
 
+
+<br/><br/>
 <a id="#how-to-save-diagram-in-svg"></a>
 ## HOW TO: Save Diagram in Scalable Vector Graphics (SVG) format
 To save diagram in SVG instead of the default PNG format, specify `painter_type` when creating ProcessMap. 
