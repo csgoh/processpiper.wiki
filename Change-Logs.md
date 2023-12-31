@@ -7,6 +7,7 @@ If you have great ideas on how to improve ProcessPiper, please send me your idea
 * Simplified connection implementation and fixed issues where some diagrams cannot be rendered.
 * Added the ability to configure connection direction
 * Added new validation. All shapes (except start/end events) require an incoming connection.
+* There is a breaking change made to processpiper.text2diagram package. See this [page]() for further information.
 
 ## 0.5.0 : 2023 August 13 
 * Implemented SVG painter [#14](https://github.com/csgoh/processpiper/discussions/14). You can now save your diagram in SVG file format. See [Wiki](https://github.com/csgoh/processpiper/wiki/Usage-Documentation) for more details.
