@@ -6,6 +6,7 @@
 
 
 <br/><br/>
+
 <a id="#how-to-save-diagram-in-svg"></a>
 ## HOW TO: Save Diagram in Scalable Vector Graphics (SVG) format
 To save diagram in SVG instead of the default PNG format, specify `painter_type` when creating ProcessMap. 
@@ -60,6 +61,8 @@ text2diagram.show_code_with_line_number(gen_code)
  28     my_process_map.draw()
  29     my_process_map.save("piper_20230813_144818.png")
 ```
+
+<br/>
 
 <a id="#how-to-select_sides"></a>
 ## HOW TO: Manually select connection sides for elements
