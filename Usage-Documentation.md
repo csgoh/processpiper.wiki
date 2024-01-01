@@ -79,7 +79,7 @@ The PiperFlow syntax for defining a process map is as follows:
     - login->enter_keyword
     - start->login->enter_keyword->search_records->result_found->display_result->logout->end
 - To add label to the connection, add ":" when connecting elements. 
-**NOTE: This is a breaking change in v0.6.** Versions prior to 0.6 use `start-"Enter Credentials->login` syntax.
+❗ **NOTE: This is a breaking change in v0.6.** Versions prior to 0.6 use `start-"Enter Credentials->login` syntax.
   - Example:
     - `start->login: Enter credentials`
 - To specify the connection point manually, add connection side. See [How to select sides](https://github.com/csgoh/processpiper/wiki/How-To#how-to-select_sides) for more information.
