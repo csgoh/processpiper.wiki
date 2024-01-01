@@ -1,8 +1,7 @@
  **Table of contents:**
-- [HOW-TO Guide for Roadmapper]
-  - [HOW-TO Save Diagram in SVG](#how-to-save-diagram-in-svg)
-  - [HOW-TO Display code with line numbers](#how-to-display-code)
-  - [HOW-TO Manually select connection sides for elements](#how-to-select_sides)
+- [HOW-TO Save Diagram in SVG](#how-to-save-diagram-in-svg)
+- [HOW-TO Display code with line numbers](#how-to-display-code)
+- [HOW-TO Manually select connection sides for elements](#how-to-select_sides)
 
 
 
