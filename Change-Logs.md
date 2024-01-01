@@ -3,7 +3,7 @@ If you have great ideas on how to improve ProcessPiper, please send me your idea
 
 <br/>
 
-## 0.6.0 : Releasing soon!
+## 0.6.0 : 2024 Jan 01
 * Simplified connection implementation and fixed issues where some diagrams cannot be rendered.
 * Added the ability to configure connection direction manually.
 * Added new validation. All shapes (except start/end events) require an incoming connection.
