@@ -5,8 +5,8 @@ If you have great ideas on how to improve ProcessPiper, please send me your idea
 
 ## 0.6.0 : 2024 Jan 01
 * Simplified connection implementation and fixed issues where some diagrams cannot be rendered.
-* Added the ability to configure connection direction manually.
-* Added new validation. All shapes (except start/end events) require an incoming connection.
+* Added the ability to configure connection direction manually.  See this [page](https://github.com/csgoh/processpiper/wiki/How-To#how-to-select_sides) for more details.
+* Added new validation. All shapes (except start, end and others events) require an incoming connection.
 * Added five additional colour schemes. Visit [Gallery](https://github.com/csgoh/processpiper/wiki/Gallery) to see the colour schemes.
 * :heavy_exclamation_mark: There is a breaking change made to processpiper.text2diagram package. See this [Breaking Changes](https://github.com/csgoh/processpiper/wiki/Breaking-Changes) for further information.
 
