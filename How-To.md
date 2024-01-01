@@ -7,7 +7,7 @@
 
 <br/><br/>
 
-<a id="#how-to-save-diagram-in-svg"></a>
+<a id="how-to-save-diagram-in-svg"></a>
 ## HOW TO: Save Diagram in Scalable Vector Graphics (SVG) format
 To save diagram in SVG instead of the default PNG format, specify `painter_type` when creating ProcessMap. 
 
@@ -19,7 +19,7 @@ with ProcessMap(
    my_process_map.save("my_process.svg")
 ```
 
-<a id="#how-to-display-code"></a>
+<a id="how-to-display-code"></a>
 ## HOW TO: Display generated code with line numbers
 To display generated code, print the return code using text2diagram.show_code_with_line_number() function.
 
@@ -64,7 +64,7 @@ text2diagram.show_code_with_line_number(gen_code)
 
 <br/>
 
-<a id="#how-to-select_sides"></a>
+<a id="how-to-select_sides"></a>
 ## HOW TO: Manually select connection sides for elements
 An element has four connection points. Namely: Top, Bottom, Left and Right.
 
