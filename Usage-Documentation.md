@@ -126,7 +126,7 @@ gen_code, img = render(input_syntax)
 print(f"Generated code:\n{gen_code}")
 img.save("my_diagram.png")
 ```
-   * If you can to see colour coded code without print it out in your code, you can do so by passing in `show_code=True`.
+   * If you want to see colour coded code without print it out in your code, you can do so by passing in `show_code=True`.
 ```python
 gen_code, img = render(input_syntax, show_code=True)
 ```
