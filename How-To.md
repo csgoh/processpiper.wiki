@@ -2,6 +2,7 @@
 - [HOW-TO Save Diagram in SVG](#how-to-save-diagram-in-svg)
 - [HOW-TO Display code with line numbers](#how-to-display-code)
 - [HOW-TO Manually select connection sides for elements](#how-to-select_sides)
+- [HOW-TO change font size for title and element](#how-to-change_font_size)
 
 
 
@@ -93,3 +94,18 @@ source_element.connect(target_element, source_connection_point=Side.RIGHT, sourc
 ```
 Note:
 * If you only specify either of the sides (`source_connection_side` or `target_connection_side`), processpiper library will automatically determine the nearest point for the corresponding element.
+
+
+<br/>
+
+<a id="how-to-change_font_size"></a>
+## HOW TO: Change font size for title, element and footer
+You can change font size for title, element and footer using the following methods. Call the methods before `draw()` method:
+```python
+process_map.set_title_font_size(30)
+process_map.set_element_font_size(10)
+process_map.set_footer("My footer", font_size=20)
+
+process_map.draw()
+process_map.save("my-diagram.png")
+```
