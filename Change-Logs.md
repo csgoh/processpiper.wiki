@@ -3,6 +3,13 @@ If you have great ideas on how to improve ProcessPiper, please send me your idea
 
 <br/>
 
+## 0.7.0 : 2024 Feb 12
+* `text2diagram.render()` function enhancements. See this page for more information.
+  * You can now display the generated code by setting `show_code=True`. See this page for more information.
+  * Added 'SVG' output option. 
+* Updated font size and spacing between elements
+* You can now change font size for both title and elements
+
 ## 0.6.0 : 2024 Jan 01
 * Simplified connection implementation and fixed issues where some diagrams cannot be rendered.
 * Added the ability to configure connection direction manually.  See this [page](https://github.com/csgoh/processpiper/wiki/How-To#how-to-select_sides) for more details.
