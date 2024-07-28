@@ -18,6 +18,12 @@ To export diagram to .bpmn format, call `export_to_bpmn()` method after `draw()`
    my_process_map.export_to_bpmn("my_process.bpmn")
 ```
 
+If you are using PiperFlow syntax, set the optional `export_to_bpmn` parameter to True. the .bpmn file name will be the same as the PNG or SVG output file name, but with .bpmn extension.
+```
+text2diagram.render(input_syntax, output_file, export_to_bpmn=True)
+```
+
+
 **Known Limitation:**
 The BPMN 2.0 specification does not support font colour or lane fill colour. The attributes listed below cannot be exported to.bpmn:
   * Pool text font
