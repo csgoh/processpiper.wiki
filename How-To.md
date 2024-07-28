@@ -1,4 +1,5 @@
  **Table of contents:**
+- [HOW-TO Export Diagram to .bpmn (XML) format](#how-to-export-diagram-to-bpmn)
 - [HOW-TO Save Diagram in SVG](#how-to-save-diagram-in-svg)
 - [HOW-TO Display code with line numbers](#how-to-display-code)
 - [HOW-TO Manually select connection sides for elements](#how-to-select_sides)
@@ -7,6 +8,16 @@
 
 
 <br/><br/>
+
+<a id="how-to-export-diagram-to-bpmn"></a>
+## HOW TO: Export Diagram to .bpmn (XML) format
+To export diagram to .bpmn format, call `export_to_bpmn()` method after `draw()` method. 
+
+```python
+   my_process_map.draw()
+   my_process_map.export_to_bpmn("my_process.bpmn")
+```
+<br/>
 
 <a id="how-to-save-diagram-in-svg"></a>
 ## HOW TO: Save Diagram in Scalable Vector Graphics (SVG) format
@@ -19,6 +30,8 @@ with ProcessMap(
    ...
    my_process_map.save("my_process.svg")
 ```
+<br/>
+
 
 <a id="how-to-display-code"></a>
 ## HOW TO: Display generated code with line numbers
