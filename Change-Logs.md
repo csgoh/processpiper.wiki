@@ -3,6 +3,10 @@ If you have great ideas on how to improve ProcessPiper, please send me your idea
 
 <br/>
 
+## 0.8.0 : 2024 July 28
+* 🆕 Export diagram to .bpmn (XML) format. See this [page](https://github.com/csgoh/processpiper/wiki/How-To#how-to-export-diagram-to-bpmn) for more information.
+
+
 ## 0.7.0 : 2024 Feb 12
 * `text2diagram.render()` function enhancements. See this [page](https://github.com/csgoh/processpiper/wiki/Usage-Documentation) for more information.
   * You can now display the generated code by setting `show_code=True`. 
