@@ -134,6 +134,12 @@ gen_code, img = render(input_syntax, show_code=True)
 ```python
 render(input_syntax, output_file = "my_diagram.svg")
 ```
+* To export the diagram to .bpmn (XML) format, set the optional `export_to_bpmn` parameter to True.
+```python
+render(input_syntax, output_file = "my_diagram.svg", export_to_bpmn = True)
+```
+The .bpmn file name will follow .svg file name. If your output_file is "my_diagram.svg", the exported .bpmn file name will be "my_diagram.bpmn"
+
 
 
 
