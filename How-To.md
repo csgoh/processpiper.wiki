@@ -17,6 +17,14 @@ To export diagram to .bpmn format, call `export_to_bpmn()` method after `draw()`
    my_process_map.draw()
    my_process_map.export_to_bpmn("my_process.bpmn")
 ```
+
+**Known Limitation:**
+The BPMN 2.0 specification does not support font colour or lane fill colour. The attributes listed below cannot be exported to.bpmn:
+  * Pool text font
+  * Lane fill colour
+  * Lane text colour
+  * Shape text colour
+
 <br/>
 
 <a id="how-to-save-diagram-in-svg"></a>
