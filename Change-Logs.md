@@ -3,6 +3,10 @@ If you have great ideas on how to improve ProcessPiper, please send me your idea
 
 <br/>
 
+## 0.8.1 : 2024 Nov 03
+* Fixed [#56](https://github.com/csgoh/processpiper/issues/56): Thanks to [Charizhardt](https://github.com/Charizhardt), the following elements are added to the incoming and outgoing nodes
+  * startEvent, endEvent, intermediateCatchEvent, task, subProcess, serviceTask, exclusiveGateway, inclusiveGateway and parallelGateway
+
 ## 0.8.0 : 2024 July 28
 * 🆕 Export diagram to .bpmn (XML) format. See this [page](https://github.com/csgoh/processpiper/wiki/How-To#how-to-export-diagram-to-bpmn) for more information.
 
