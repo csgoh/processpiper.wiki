@@ -107,7 +107,7 @@ Processpiper library connects these shapes automatically according to their conn
 To draw a connection from source element's bottom point to target element's left point as shown above, specify the `source_connection_side` and `target_connection_side` when calling `connect()` method.
 
 ```python
-source_element.connect(target_element, source_connection_point=Side.BOTTOM, source_connection_point=Side.LEFT)
+source_element.connect(target_element, source_connection_point=Side.BOTTOM, target_connection_point=Side.LEFT)
 ```
 
 ### Example 2: Connect from Side.RIGHT to Side.RIGHT
