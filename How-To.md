@@ -117,7 +117,7 @@ source_element.connect(target_element, source_connection_point=Side.BOTTOM, sour
 To draw a connection from source element's right point to target element's right point as shown above, specify the `source_connection_side` and `target_connection_side` when calling `connect()` method.
 
 ```python
-source_element.connect(target_element, source_connection_point=Side.RIGHT, source_connection_point=Side.RIGHT)
+source_element.connect(target_element, source_connection_point=Side.RIGHT, target_connection_point=Side.RIGHT)
 ```
 Note:
 * If you only specify either of the sides (`source_connection_side` or `target_connection_side`), processpiper library will automatically determine the nearest point for the corresponding element.
